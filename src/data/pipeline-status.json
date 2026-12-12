@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-11T06:35:35.264Z",
+  "updated_at": "2026-12-12T06:32:33.496Z",
   "markets": {
     "journal-square": {
       "id": "journal-square",
       "name": "Journal Square",
       "live": true,
-      "as_of": "2026-12-10",
-      "generated_at": "2026-12-11T04:49:08+00:00",
+      "as_of": "2026-12-11",
+      "generated_at": "2026-12-12T04:33:15+00:00",
       "buildings": 13,
-      "available": 245,
+      "available": 244,
       "source": "https://akski87.github.io/journal-square-monitor/dashboard_data.json",
       "method": "upstream-sync",
       "upstream": "https://akski87.github.io/journal-square-monitor/dashboard_data.json",
       "scraper_repo": "https://github.com/akski87/journal-square-monitor",
-      "last_sync_at": "2026-12-11T06:35:35.264Z",
+      "last_sync_at": "2026-12-12T06:32:33.496Z",
       "warnings": [
-        "134 Baldwin: no listings captured on 2026-12-10 (last seen 2026-08-18) — excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-        "55 Jordan: no listings captured on 2026-12-10 (last seen 2026-09-01) — excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-        "MetroVue: no listings captured on 2026-12-10 (last seen 2026-11-06) — excluded from current averages; site may have been unreachable or empty (check the Actions log).",
-        "Orchard: no listings captured on 2026-12-10 (last seen 2026-07-24) — excluded from current averages; site may have been unreachable or empty (check the Actions log)."
+        "134 Baldwin: no listings captured on 2026-12-11 (last seen 2026-08-18) — excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+        "55 Jordan: no listings captured on 2026-12-11 (last seen 2026-09-01) — excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+        "MetroVue: no listings captured on 2026-12-11 (last seen 2026-11-06) — excluded from current averages; site may have been unreachable or empty (check the Actions log).",
+        "Orchard: no listings captured on 2026-12-11 (last seen 2026-07-24) — excluded from current averages; site may have been unreachable or empty (check the Actions log)."
       ],
       "errors": []
     }
